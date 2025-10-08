@@ -294,7 +294,6 @@ func copyBuiltinsToParent(mod, parentMod *Builtins, modName string) {
 	parentMod.Update(&Builtins{
 		Types:   mod.Types,
 		Methods: mod.Methods,
-		Members: mod.Members,
 	})
 }
 
